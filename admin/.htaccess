@@ -1,0 +1,5 @@
+# Never serve the bootstrap directly.
+<FilesMatch "^_">
+  Require all denied
+</FilesMatch>
+Options -Indexes

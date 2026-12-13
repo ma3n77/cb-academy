@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f2f4f8;
+  color: #050b1a;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #e05d27;
+  color: #fff;
+}
+
+*:focus-visible {
+  outline: 2px solid #0224ff;
+  outline-offset: 3px;
+}
+
+/* Display type: Bebas is drawn tall and tight — give it room to breathe. */
+.display {
+  font-family: var(--font-bebas), Impact, sans-serif;
+  letter-spacing: 0.012em;
+  line-height: 0.88;
+  text-transform: uppercase;
+}
+
+[dir='rtl'] .display {
+  font-family: var(--font-arabic), Tahoma, sans-serif;
+  text-transform: none;
+  line-height: 1.12;
+  letter-spacing: 0;
+  font-weight: 800;
+}
+
+/* Small caps label used above section headings. */
+.label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+[dir='rtl'] .label {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* A hairline that reads as paper, not as a UI divider. */
+.hairline {
+  border-color: #d7dce6;
+}
+
+/* Thin vertical measure for the curriculum spine. */
+.spine::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.65rem;
+  bottom: 0;
+  width: 1px;
+  background: #d7dce6;
+}
+
+.ink-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

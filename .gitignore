@@ -1,0 +1,14 @@
+api/config.php
+site/node_modules/
+site/.next/
+site/out/
+*.tsbuildinfo
+next-env.d.ts
+
+/.claude/
+/.preview-server/
+/.tools/
+/preview/
+/originals/
+.env*
+*.sqlite
